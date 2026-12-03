@@ -1,0 +1,147 @@
+[
+  {
+    "path": ".gitignore",
+    "sha256": "d0bb721659f5d157dea1332d5005f5e067df08392af90db4c5d1b0210727f19a",
+    "bytes": 126
+  },
+  {
+    "path": "README.md",
+    "sha256": "1d9ff4c7bc590f3cc15d2fdad2f331819f3c98036eea8b46b4c465fa10de58ac",
+    "bytes": 5019
+  },
+  {
+    "path": "THIRD_PARTY.md",
+    "sha256": "129c13941870b2de98102366bffc5a99ce4d10c356666679e82d36c4cead8875",
+    "bytes": 2219
+  },
+  {
+    "path": "configs/episode_selection.json",
+    "sha256": "aff82b1c91ee974c47d6155283ac6d46ab5715a2b612d24ad62a8f46ce129279",
+    "bytes": 7388
+  },
+  {
+    "path": "configs/submission-requirements.txt",
+    "sha256": "956565520b751903d355681ebd2806b0ba85c125eefec81bff4b33ef81ba086a",
+    "bytes": 2289
+  },
+  {
+    "path": "configs/train_config.recorded.json",
+    "sha256": "187f25c8dcff8880d6a116d4fe361a3b8576fe4bc5716b5282eed3b87b3067d2",
+    "bytes": 8039
+  },
+  {
+    "path": "docs/experiments.md",
+    "sha256": "367d91f81eb8da5b6450752a152389be913410a5a10413d1d77677924c9194ec",
+    "bytes": 3128
+  },
+  {
+    "path": "docs/provenance.md",
+    "sha256": "f1e97bbaf2b1c0c4bfd463112e23a3ef11cc42c6dc6fcc4e8f6874187c47c0af",
+    "bytes": 3978
+  },
+  {
+    "path": "docs/reproduction.md",
+    "sha256": "d5b8e8ceed5fe65ccc35baff36ce6cfc527c62a53e01ac695175f933e254d0d9",
+    "bytes": 4777
+  },
+  {
+    "path": "evaluation/compare_recorded.py",
+    "sha256": "102d784b28472a0f9a5ecdfbb5ea64da1d8058905c7818a7c6936145491e5e76",
+    "bytes": 1710
+  },
+  {
+    "path": "evaluation/plot_recorded.py",
+    "sha256": "8f446fc29b94e054da6b621e119e4a2dc3bd7cec0d6f694295be2e4373de2a18",
+    "bytes": 1411
+  },
+  {
+    "path": "evaluation/summarize_evaluation.py",
+    "sha256": "b39a102cf0eef2aefe09c395fb00f271d63e86f7ec03e11455c1cb55975a213d",
+    "bytes": 2216
+  },
+  {
+    "path": "evidence/leaderboard-record.json",
+    "sha256": "5d27e4129f52e97cb8d93315036d7ceb650f70cf96b98a4b7720c9ebfb712d2e",
+    "bytes": 104
+  },
+  {
+    "path": "evidence/pi05_base_n10.json",
+    "sha256": "7d7f3a3b7a5ff267bf843a740bbacca4ca342141c321cfee16671e125efbe252",
+    "bytes": 4168
+  },
+  {
+    "path": "evidence/pi05_base_n10.tasks.json",
+    "sha256": "7489fc5318bf3b770c1d40e5620c5c21afffce535b09c27fb385d69161c868d1",
+    "bytes": 15711
+  },
+  {
+    "path": "evidence/pi05_lora_n10.json",
+    "sha256": "dd4ae2d57756594dd8f1e88b0f899db878d05d19c324b21db409a9edf66fe0b4",
+    "bytes": 4183
+  },
+  {
+    "path": "evidence/pi05_lora_n10.tasks.json",
+    "sha256": "da10744331fc12c24e6afc7e6b382cc5cdf0dc6516b58ce776ecc1d98388d233",
+    "bytes": 15733
+  },
+  {
+    "path": "evidence/pi05_lora_n10_sg11.json",
+    "sha256": "6470b6cb3b535c5cd460991c4a08b73ad9067cb036fd55aae067311543a8c118",
+    "bytes": 4139
+  },
+  {
+    "path": "evidence/pi05_lora_n10_sg11.tasks.json",
+    "sha256": "1d38fb66c5f03595bbc46d351af8c75eebe26e3b1585f1b5e908e2719816aeef",
+    "bytes": 15736
+  },
+  {
+    "path": "evidence/smolvla_prior03.json",
+    "sha256": "7e4df7c39330240aa22feeef8cbe68a012510fb69e42663f10e79db0e4b4a353",
+    "bytes": 2922
+  },
+  {
+    "path": "evidence/smolvla_prior03.tasks.json",
+    "sha256": "f2a7c5dc4ba3d579ee272f28aee4fba0cc2456d16716cea9ad871e86742aa448",
+    "bytes": 10478
+  },
+  {
+    "path": "evidence/training_step.json",
+    "sha256": "f53b0970272eaf4a61a3b58787a039e399b193f1838a63e45ae25ed41bccab18",
+    "bytes": 60
+  },
+  {
+    "path": "figures/smoothing-comparison.png",
+    "sha256": "15cd4970e611983389aeed9334f84adcdb0631693816da4ccd112e7eb5909a25",
+    "bytes": 59767
+  },
+  {
+    "path": "inference/policy.py",
+    "sha256": "032f1e666cf57cfe5456873a79142770cbc08fcd98f4a2706bc07d5289e53ad3",
+    "bytes": 16796
+  },
+  {
+    "path": "media/README.md",
+    "sha256": "03f9cdf0caa6f1c726c41597403c16bf3f1b0618d7f88e5bfe501bd70a3b5b0c",
+    "bytes": 666
+  },
+  {
+    "path": "results/comparison.csv",
+    "sha256": "92a9a5424849c7df3b235538efdc9f8909318f98139952668564d67150501799",
+    "bytes": 1650
+  },
+  {
+    "path": "tests/test_policy_postprocessing.py",
+    "sha256": "19c3b64fe5d979dcb02b17e52ec65e8daabb2ac4a124c4c4ac1cc97f833d4f8c",
+    "bytes": 2603
+  },
+  {
+    "path": "train/merge_lora.py",
+    "sha256": "d9f71d8a5f7fcb3c32429dfec2ab6478b1213784ab0b2ffdfe20edc48adf8dd7",
+    "bytes": 5642
+  },
+  {
+    "path": "train/run_lora.sh",
+    "sha256": "d0ee6ec6ae12439e350926634e3da7bad2edf384cc608cd0964bfabba6b93131",
+    "bytes": 2570
+  }
+]

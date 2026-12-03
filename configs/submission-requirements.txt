@@ -1,0 +1,51 @@
+# ポリシーサーバーの依存（必須、削除しないでください）
+fastapi>=0.68
+uvicorn>=0.15
+msgpack>=1.0
+numpy>=1.19
+
+# lerobot と transformers はどちらも pip 依存にせず zip に同梱する（vendoring）。
+# 理由1: lerobot→pynput→evdev の連鎖で、採点イメージ（python3-dev なし）では
+#   evdev のソースビルドが Python.h 不在で失敗するため（v4 で実証済み）。
+# 理由2: pi0/pi0.5 (PI05Policy) は lerobot[pi] extra が要求する専用フォーク版
+#   transformers==4.53.3 (github.com/huggingface/transformers @ fix/lerobot_openpi)
+#   を必要とする。transformers.models.siglip.check モジュールがその中にしか
+#   存在せず、通常配布版 transformers (>=4.57系) では PI05Pytorch.__init__ が
+#   "An incorrect transformer version is used" で必ず落ちる。git+https 依存を
+#   requirements.txt に書くのは禁止（validate_submission.py が req.external_url
+#   として拒否する）でもあるため、ソースごと zip に同梱する方式を採る。
+#
+# 以下は vendored lerobot 0.4.4 + transformers 4.53.3(fork) + PI05Policy 推論が
+# import する依存の実測確定リスト（venv_policy: クリーンな python3.10 venv に
+# lerobot[pi]==0.4.4 を導入後、fork版 transformers 4.53.3 のソースと
+# tokenizers==0.21.4 を追加導入して構築。import チェーン確認済み）。
+torch==2.10.0
+torchvision==0.25.0
+tokenizers==0.21.4
+safetensors==0.8.0
+accelerate==1.14.0
+datasets==4.8.5
+diffusers==0.35.2
+draccus==0.10.0
+einops==0.8.2
+num2words==0.5.14
+imageio==2.37.4
+jsonlines==4.0.0
+deepdiff==8.6.2
+gymnasium==1.3.0
+pyserial==3.5
+av==15.1.0
+pillow==12.3.0
+packaging==25.0
+
+# transformers を vendoring した副作用: pip はもう transformers 経由で
+# huggingface-hub/regex/filelock/pyyaml/requests/tqdm を自動解決してくれない
+# （通常は diffusers/datasets/accelerate 経由の推移依存で入るが、pip はその
+# 場合 transformers 4.53.3 自身の制約 (huggingface-hub<1.0,>=0.30.0 など) を
+# 一切知らないため、実測で動作確認したバージョンに明示的に固定する）。
+huggingface-hub==0.35.3
+regex==2026.7.19
+filelock==3.32.2
+PyYAML==6.0.3
+requests==2.34.2
+tqdm==4.70.0
