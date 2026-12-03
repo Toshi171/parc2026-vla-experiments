@@ -6,13 +6,13 @@
   },
   {
     "path": "README.md",
-    "sha256": "1d9ff4c7bc590f3cc15d2fdad2f331819f3c98036eea8b46b4c465fa10de58ac",
-    "bytes": 5019
+    "sha256": "733f731af2c3e145397544c454747ef547b50ae7cde8b4aef95d2520ab117c9e",
+    "bytes": 2182
   },
   {
     "path": "THIRD_PARTY.md",
-    "sha256": "129c13941870b2de98102366bffc5a99ce4d10c356666679e82d36c4cead8875",
-    "bytes": 2219
+    "sha256": "8590e264b6cb01eb9c9ddd3cf7aab7931ec872ace36501060301edae15036ed4",
+    "bytes": 1731
   },
   {
     "path": "configs/episode_selection.json",
@@ -31,18 +31,23 @@
   },
   {
     "path": "docs/experiments.md",
-    "sha256": "367d91f81eb8da5b6450752a152389be913410a5a10413d1d77677924c9194ec",
-    "bytes": 3128
+    "sha256": "d61f0024eeda4439797c64347d2954fd89810c15afb8aa7d6cff9d57b6893ae4",
+    "bytes": 2338
+  },
+  {
+    "path": "docs/next_steps.md",
+    "sha256": "54dd8d7dbc93aca3cb9f7023c9ca4a49d012480135fee1333a2dda4e8040bcdf",
+    "bytes": 352
   },
   {
     "path": "docs/provenance.md",
-    "sha256": "f1e97bbaf2b1c0c4bfd463112e23a3ef11cc42c6dc6fcc4e8f6874187c47c0af",
-    "bytes": 3978
+    "sha256": "11b94ff613c1b18021e0a7caef53c4484f24444937f8a8ad41fc7fc920da47ee",
+    "bytes": 3028
   },
   {
     "path": "docs/reproduction.md",
-    "sha256": "d5b8e8ceed5fe65ccc35baff36ce6cfc527c62a53e01ac695175f933e254d0d9",
-    "bytes": 4777
+    "sha256": "25411fcb3db2d64a84a11500962427abfe900308c0f105d15d7794076a6bc1c3",
+    "bytes": 3902
   },
   {
     "path": "evaluation/compare_recorded.py",
@@ -118,11 +123,6 @@
     "path": "inference/policy.py",
     "sha256": "032f1e666cf57cfe5456873a79142770cbc08fcd98f4a2706bc07d5289e53ad3",
     "bytes": 16796
-  },
-  {
-    "path": "media/README.md",
-    "sha256": "03f9cdf0caa6f1c726c41597403c16bf3f1b0618d7f88e5bfe501bd70a3b5b0c",
-    "bytes": 666
   },
   {
     "path": "results/comparison.csv",
